@@ -194,3 +194,11 @@ Blood Studio is an independent project and is not an official Anomaly product.
 
 ### Bundled tools
 Blood Studio also relies on [LLVM (clang/lld)](https://llvm.org), [Git](https://git-scm.com), [GNU Bash](https://www.gnu.org/software/bash/) and [xterm.js](https://xtermjs.org). Each belongs to its respective authors and is distributed under its own license.
+
+## License
+
+Blood Studio's own source code and documentation are licensed under the MIT License — Copyright © 2026 LK-TEAM. See [`LICENSE`](LICENSE).
+
+This license covers Blood Studio itself and is separate from the license of the Blood programming language, its compiler and its standard library, which are by Anomaly under the MIT License (Copyright © 2026 Anomaly).
+
+Blood Studio bundles third-party tools and libraries. License notices are included with the application assets, and the corresponding source code and license texts for bundled GPL/LGPL components are available in [`LICENSES.zip`](LICENSES.zip).
