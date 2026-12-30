@@ -1,34 +1,138 @@
-# Blood Studio
+<p align="center">
+  <img src="assets/logo.png" width="132" alt="Blood Studio logo">
+</p>
 
-**Blood Studio** is a native Android IDE for the **Blood** programming language: edit, compile, run, test and package Blood projects directly on your phone, with a full terminal built in.
+<h1 align="center">Blood Studio</h1>
+
+<p align="center">
+  <b>A native Android IDE for the Blood programming language.</b><br>
+  Write, check, test, build, run and package Blood projects directly on your phone — no PC or Termux required.
+</p>
+
+<p align="center">
+  <a href="https://github.com/BestoLK/blood-studio-releases/releases/latest">
+    <img alt="Latest release" src="https://img.shields.io/github/v/release/BestoLK/blood-studio-releases?style=for-the-badge&color=D7263D&label=release">
+  </a>
+  <img alt="Android 9+" src="https://img.shields.io/badge/Android-9%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+  <img alt="ARM64" src="https://img.shields.io/badge/ABI-arm64--v8a-D7263D?style=for-the-badge">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/BestoLK/blood-studio-releases/total?style=for-the-badge&color=D7263D&label=downloads">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BestoLK/blood-studio-releases/releases/latest"><b>⬇ Download the latest release</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/BestoLK/blood-studio-releases/releases">All releases &amp; betas</a>
+</p>
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/code-editor.jpg" width="280" alt="Blood Studio code editor">
+      <br><b>Code editor</b>
+      <br><sub>Blood syntax highlighting, tabs, auto-indent and diagnostics.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/file-manager.jpg" width="280" alt="Blood Studio project files drawer">
+      <br><b>Projects &amp; files</b>
+      <br><sub>Project drawer with compiler status, file tree and quick actions.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/terminal.jpg" width="280" alt="Blood Studio terminal">
+      <br><b>Integrated terminal</b>
+      <br><sub>Real PTY shell with bash, Blood CLI, git and extra keys.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Features
 
-- Code editor with Blood syntax highlighting, line numbers, tabs, autocomplete, auto-indent, bracket and quote auto-close, undo/redo, find and replace, go to line and symbol outline (LSP).
-- Bundled Blood compiler and standard library (compile and run offline).
-- Check, test (VM), lint, native `android-arm64` build and run with live streaming output and Stop.
-- Real terminal (PTY) with bash, extra keys, Ctrl/Alt, git and the Blood package manager (`blood pkg`).
-- Problems panel with diagnostics, hover and go-to-definition via LSP.
-- Project manager: create/open files and projects, import/export ZIP.
-- Editor and terminal settings: font size, light/dark/system theme, autocomplete, auto-indent and auto-close.
-- Built-in updates from GitHub Releases with a **Release (stable)** channel and an optional **Pre-release (beta)** channel.
-- Credits: **Creado por LK-TEAM**.
+### Editor
+- Blood syntax highlighting with line numbers and a status bar (file, Ln/Col, lines, characters, dirty state).
+- Multiple file tabs with close buttons.
+- Autocomplete suggestions for document identifiers and Blood keywords.
+- Auto-indent on new lines, bracket/quote auto-close, undo/redo.
+- Find & replace with next/previous, replace one/replace all and match counter.
+- Go to line, symbol outline, hover information and go-to-definition via LSP.
+- Live diagnostics with error markers in the editor and a Problems panel that jumps to the exact line/column.
+- Theme support: system default, dark and light. Adjustable editor and terminal font size.
+
+### Build, test and run
+- **Bundled Blood compiler and standard library** — compiles and runs offline on-device.
+- **Check**, **Test (VM)**, **Lint**, **Build for `android-arm64`** and **Build & run**.
+- Live streaming output while building and running.
+- **Stop** button that cancels a running build or program.
+- Parsed compiler diagnostics with severity, line/column and highlighted ranges.
+- Native `android-arm64` output executed directly from the project directory.
+
+### Terminal
+- Full-screen terminal built on xterm.js and a native PTY (`forkpty`) running bundled bash.
+- Full toolchain environment on `PATH`: `blood`, clang/lld, git and the stdlib store.
+- Extra key row: Esc, Ctrl, Alt, Tab, arrows, Home/End, PgUp/PgDn and symbols.
+- Sticky Ctrl/Alt modifiers and full hardware keyboard passthrough when open.
+- Restart shell button and configurable terminal font size.
+- No Termux installation or Termux paths needed at runtime.
+
+### Projects and packages
+- Create, open and switch between Blood projects.
+- Create, rename and delete files; project scaffold (`package.blood`, `main.blood`, `.gitignore`, `.gitattributes`, `AGENTS.md`).
+- Import and export projects as ZIP using the system file picker.
+- Package manager: search the Blood package catalog (`blood pkg search`), install packages (`blood pkg add`) and automatically update manifest grants/capabilities.
+
+### Built-in updates
+- Checks the public GitHub Releases API for this repository.
+- **Release** channel: stable versions only.
+- **Pre-release** channel: optional beta versions, toggleable in **Settings → Receive beta (pre-release) updates**.
+- In-app update dialog with the release notes, channel, publish date, download link and release page.
+- Manual **Check for updates** from the overflow menu or Settings, plus automatic check on launch.
+- Installing a newer APK over an older version keeps your data and **does not require uninstalling**. Changed bundled toolchains are refreshed automatically using a build-time SHA-256 fingerprint.
 
 ## Requirements
 
-- Android 9 or later (API 28+).
-- **ARM64** device (`arm64-v8a`).
+| | |
+|---|---|
+| **OS** | Android 9 or later (API 28+) |
+| **Architecture** | ARM64 (`arm64-v8a`) |
+| **Storage** | Approx. 600 MB free for install + toolchains |
+| **Network** | Only needed for package downloads and update checks |
 
-## Downloads
+## Installation
 
-Stable and beta versions are published in the **Releases** section of this repository.
+1. Open the **[Releases](https://github.com/BestoLK/blood-studio-releases/releases)** page.
+2. Download the latest **stable** APK (or a **Pre-release** beta if you want early builds).
+3. Allow installation from unknown sources for your browser/file manager when prompted.
+4. Install the APK and open **Blood Studio**.
+5. On first launch the bundled compiler, stdlib, clang/lld, git and bash are unpacked once — wait for the progress overlay to finish.
 
-- **Release**: recommended stable versions.
-- **Pre-release**: beta versions to try new features before their stable release.
+> **Updating:** install the new APK directly over the old version. Do not uninstall first; your projects and settings are preserved, and bundled toolchains are re-extracted automatically when they change.
 
-## Updates
+## Keyboard shortcuts
 
-Blood Studio checks for updates using the public GitHub Releases API. When a newer version is available, it shows an in-app dialog with the release notes and a download link. Beta updates can be enabled or disabled in **Settings → Receive beta (pre-release) updates**.
+| Shortcut | Action |
+|---|---|
+| `Ctrl + S` | Save current file |
+| `Ctrl + F` | Find & replace |
+| `Ctrl + R` / `F5` | Build & run |
+| `Ctrl + B` | Build for `android-arm64` |
+| `Ctrl + T` | Run tests (VM) |
+| `Ctrl + G` | Go to line |
+| `Ctrl + Z` | Undo |
+| `Ctrl + Shift + Z` / `Ctrl + Y` | Redo |
+| `Esc` | Close find bar / panel / terminal overlay |
+
+When the terminal overlay is open, all keys (including `Ctrl+C`, `Ctrl+Z`, `Esc` and arrows) go to the shell.
+
+## Release channels
+
+| Channel | What you get | How to enable |
+|---|---|---|
+| **Release** | Tested stable versions | Default |
+| **Pre-release** | Beta builds with upcoming features | Settings → Receive beta (pre-release) updates |
+
+Release notes shown in the update dialog come directly from each GitHub Release description.
 
 ## Credits
 
