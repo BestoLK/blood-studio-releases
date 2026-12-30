@@ -26,6 +26,27 @@
 
 ---
 
+## What is Blood Studio?
+
+**Blood Studio** is an integrated development environment (IDE) that turns an Android phone or tablet into a complete workstation for the [Blood programming language](https://blood-lang.org). It is more than a code viewer or a remote client: the toolchain ships inside the app, including the Blood compiler and standard library, clang/lld, git and bash. Your code is checked, compiled and executed **on the device itself**.
+
+With it you can:
+
+- **Learn Blood** from your phone, starting from a sample project.
+- **Develop real projects** with multiple files, diagnostics, tests and native `android-arm64` builds.
+- **Work offline.** A connection is only needed for package downloads and update checks.
+- **Use the command line** through a built-in terminal, without installing Termux.
+
+A typical workflow: create a project → write code with live diagnostics → **Check** and **Test** → **Build & run** → export the project as a ZIP.
+
+## About the Blood language
+
+[Blood](https://github.com/anomalyco/blood) is a systems programming language created by **[Anomaly](https://github.com/anomalyco)**, the team behind OpenCode. It compiles to native code and WebAssembly, and offers compile-time ownership checking without a garbage collector or lifetime annotations, typed effects, structured concurrency and a self-hosting compiler.
+
+> **Note:** Blood is pre-alpha software. Expect breaking changes before 1.0.
+
+---
+
 ## Screenshots
 
 <table>
@@ -142,4 +163,17 @@ Release notes shown in the update dialog come directly from each GitHub Release 
 
 ## Credits
 
+### Blood Studio
 Created by **LK-TEAM**.
+
+### Blood programming language
+The Blood language, its compiler, standard library and packages are the work of **[Anomaly](https://github.com/anomalyco)** and the Blood contributors. The language was introduced by **Kit Langton**.
+
+- Repository: [github.com/anomalyco/blood](https://github.com/anomalyco/blood)
+- Website: [blood-lang.org](https://blood-lang.org)
+- License: MIT, Copyright © 2026 Anomaly
+
+Blood Studio is an independent project and is not an official Anomaly product.
+
+### Bundled tools
+Blood Studio also relies on [LLVM (clang/lld)](https://llvm.org), [Git](https://git-scm.com), [GNU Bash](https://www.gnu.org/software/bash/) and [xterm.js](https://xtermjs.org). Each belongs to its respective authors and is distributed under its own license.
