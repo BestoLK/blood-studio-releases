@@ -24,6 +24,9 @@
   <a href="https://github.com/BestoLK/blood-studio-releases/releases">All releases &amp; betas</a>
 </p>
 
+> [!WARNING]
+> **Blood Studio is still in development.** It may have bugs and incomplete features. If you find a problem, please use **Report a bug** in the app.
+
 ---
 
 ## What is Blood Studio?
