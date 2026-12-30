@@ -91,7 +91,8 @@
 - Checks the public GitHub Releases API for this repository.
 - **Release** channel: stable versions only.
 - **Pre-release** channel: optional beta versions, toggleable in **Settings → Receive beta (pre-release) updates**.
-- In-app update dialog with the release notes, channel, publish date, download link and release page.
+- In-app update dialog with **rendered Markdown release notes** (headings, lists, bold, code and links), channel, publish date and release page link.
+- **Download and Install** button with live download progress: downloads the APK in-app and opens the system installer, including the Android “Allow from this source” permission flow.
 - Manual **Check for updates** from the overflow menu or Settings, plus automatic check on launch.
 - Installing a newer APK over an older version keeps your data and **does not require uninstalling**. Changed bundled toolchains are refreshed automatically using a build-time SHA-256 fingerprint.
 
