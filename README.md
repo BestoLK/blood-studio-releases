@@ -28,7 +28,7 @@ Las versiones estables y beta se publican en la sección **Releases** de este re
 
 ## Actualizaciones
 
-Blood Studio comprueba las actualizaciones usando la API pública de Releases de GitHub. Si hay una versión nueva, muestra un diálogo con las notas del lanzamiento y el enlace de descarga. Las actualizaciones beta se pueden activar o desactivar desde **Ajustes → Include beta (pre-release) updates**.
+Blood Studio comprueba las actualizaciones usando la API pública de Releases de GitHub. Si hay una versión nueva, muestra un diálogo con las notas del lanzamiento y el enlace de descarga. Las actualizaciones beta se pueden activar o desactivar desde **Ajustes → Receive beta (pre-release) updates**.
 
 ## Créditos
 
