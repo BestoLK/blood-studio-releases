@@ -1,35 +1,35 @@
 # Blood Studio
 
-**Blood Studio** es un IDE nativo de Android para el lenguaje de programación **Blood**: edita, compila, ejecuta, prueba y empaqueta proyectos Blood directamente en tu teléfono, con un terminal completo integrado.
+**Blood Studio** is a native Android IDE for the **Blood** programming language: edit, compile, run, test and package Blood projects directly on your phone, with a full terminal built in.
 
-## Características
+## Features
 
-- Editor de código con resaltado de sintaxis de Blood, numeración de líneas, pestañas, autocompletado, auto-indent, auto-cierre de paréntesis y comillas, deshacer/rehacer, buscar y reemplazar, ir a línea y contorno de símbolos (LSP).
-- Compilador Blood y stdlib integrados (funciona sin conexión para compilar y ejecutar).
-- Check, test (VM), lint, build nativo para `android-arm64` y ejecución con salida en vivo.
-- Terminal real (PTY) con bash, teclas extra, Ctrl/Alt, git y gestor de paquetes Blood (`blood pkg`).
-- Panel de problemas con diagnósticos, hover e ir a definición vía LSP.
-- Gestor de proyectos: crear/abrir archivos y proyectos, importar/exportar ZIP.
-- Ajustes de editor y terminal: tamaño de fuente, tema claro/oscuro/sistema, autocompletado, auto-indent y auto-cierre.
-- Actualizaciones integradas desde GitHub Releases, con canal **Release** estable y canal **Pre-release (beta)** opcional.
-- Créditos: **Creado por LK-TEAM**.
+- Code editor with Blood syntax highlighting, line numbers, tabs, autocomplete, auto-indent, bracket and quote auto-close, undo/redo, find and replace, go to line and symbol outline (LSP).
+- Bundled Blood compiler and standard library (compile and run offline).
+- Check, test (VM), lint, native `android-arm64` build and run with live streaming output and Stop.
+- Real terminal (PTY) with bash, extra keys, Ctrl/Alt, git and the Blood package manager (`blood pkg`).
+- Problems panel with diagnostics, hover and go-to-definition via LSP.
+- Project manager: create/open files and projects, import/export ZIP.
+- Editor and terminal settings: font size, light/dark/system theme, autocomplete, auto-indent and auto-close.
+- Built-in updates from GitHub Releases with a **Release (stable)** channel and an optional **Pre-release (beta)** channel.
+- Credits: **Creado por LK-TEAM**.
 
-## Requisitos
+## Requirements
 
-- Android 9 o superior (API 28+).
-- Dispositivo **ARM64** (`arm64-v8a`).
+- Android 9 or later (API 28+).
+- **ARM64** device (`arm64-v8a`).
 
-## Descargas
+## Downloads
 
-Las versiones estables y beta se publican en la sección **Releases** de este repositorio.
+Stable and beta versions are published in the **Releases** section of this repository.
 
-- **Release**: versiones estables recomendadas.
-- **Pre-release**: versiones beta para probar novedades antes de su lanzamiento estable.
+- **Release**: recommended stable versions.
+- **Pre-release**: beta versions to try new features before their stable release.
 
-## Actualizaciones
+## Updates
 
-Blood Studio comprueba las actualizaciones usando la API pública de Releases de GitHub. Si hay una versión nueva, muestra un diálogo con las notas del lanzamiento y el enlace de descarga. Las actualizaciones beta se pueden activar o desactivar desde **Ajustes → Receive beta (pre-release) updates**.
+Blood Studio checks for updates using the public GitHub Releases API. When a newer version is available, it shows an in-app dialog with the release notes and a download link. Beta updates can be enabled or disabled in **Settings → Receive beta (pre-release) updates**.
 
-## Créditos
+## Credits
 
-Creado por **LK-TEAM**.
+Created by **LK-TEAM**.
