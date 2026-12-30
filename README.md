@@ -69,7 +69,7 @@
 - Native `android-arm64` output executed directly from the project directory.
 
 ### Terminal
-- Full-screen terminal built on xterm.js and a native PTY (`forkpty`) running bundled bash.
+- Full-screen terminal built on xterm.js and a native PTY (`forkpty`) running bundled bash, with an LK-TEAM ASCII startup banner.
 - Full toolchain environment on `PATH`: `blood`, clang/lld, git and the stdlib store.
 - Extra key row: Esc, Ctrl, Alt, Tab, arrows, Home/End, PgUp/PgDn and symbols.
 - Sticky Ctrl/Alt modifiers and full hardware keyboard passthrough when open.
@@ -77,10 +77,15 @@
 - No Termux installation or Termux paths needed at runtime.
 
 ### Projects and packages
-- Create, open and switch between Blood projects.
-- Create, rename and delete files; project scaffold (`package.blood`, `main.blood`, `.gitignore`, `.gitattributes`, `AGENTS.md`).
+- Create, open and switch between Blood projects, with a **blank project** option or the sample scaffold (`package.blood`, `main.blood`, `.gitignore`, `.gitattributes`, `AGENTS.md`).
+- Create, rename and delete files; **delete projects** with confirmation and a safe fallback to another project.
 - Import and export projects as ZIP using the system file picker.
 - Package manager: search the Blood package catalog (`blood pkg search`), install packages (`blood pkg add`) and automatically update manifest grants/capabilities.
+
+### Bug reports
+- **Report a bug** in the overflow menu or Settings explains what to include (steps, expected vs actual behavior, logs).
+- App version, Android version/API, device manufacturer/model and ABI are attached automatically, then a prefilled issue opens on this repository's GitHub Issues.
+- Uncaught crashes are saved with a stack trace and device info, and offered for reporting on the next launch.
 
 ### Built-in updates
 - Checks the public GitHub Releases API for this repository.
