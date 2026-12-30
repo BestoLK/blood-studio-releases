@@ -139,6 +139,20 @@ A typical workflow: create a project → write code with live diagnostics → **
 
 > **Updating:** install the new APK directly over the old version. Do not uninstall first; your projects and settings are preserved, and bundled toolchains are re-extracted automatically when they change.
 
+## Building from source
+
+The source code is in this repository. The prebuilt compiler and toolchain binaries are distributed in the **[toolchain release](https://github.com/BestoLK/blood-studio-releases/releases/tag/toolchain-v0.0.26)** because GitHub blocks files larger than 100 MiB in regular Git. Download them first and place them in the project before building:
+
+| Download | Destination |
+|---|---|
+| [`toolchain.zip`](https://github.com/BestoLK/blood-studio-releases/releases/download/toolchain-v0.0.26/toolchain.zip) | `app/src/main/assets/toolchain.zip` |
+| [`clang-toolchain.zip`](https://github.com/BestoLK/blood-studio-releases/releases/download/toolchain-v0.0.26/clang-toolchain.zip) | `app/src/main/assets/clang-toolchain.zip` |
+| [`git-toolchain.zip`](https://github.com/BestoLK/blood-studio-releases/releases/download/toolchain-v0.0.26/git-toolchain.zip) | `app/src/main/assets/git-toolchain.zip` |
+| [`shell-toolchain.zip`](https://github.com/BestoLK/blood-studio-releases/releases/download/toolchain-v0.0.26/shell-toolchain.zip) | `app/src/main/assets/shell-toolchain.zip` |
+| [`libblood.so`](https://github.com/BestoLK/blood-studio-releases/releases/download/toolchain-v0.0.26/libblood.so) | `app/src/main/jniLibs/arm64-v8a/libblood.so` |
+
+Create the `jniLibs/arm64-v8a` folder if it does not exist. Do not rename or modify the files. After placing them, open the project in Android Studio or run `./gradlew assembleDebug`. See [`BUILDING.md`](BUILDING.md) for requirements, checksums and signing instructions.
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |

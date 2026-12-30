@@ -1,0 +1,40 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.idea/
+*.iml
+
+# Signing material and secrets — generate your own keys
+*.keystore
+*.jks
+*.p12
+keystore.properties
+signing/
+.env
+*.env
+
+# Required compiler/toolchain binaries — download from the toolchain release
+app/src/main/assets/toolchain.zip
+app/src/main/assets/clang-toolchain.zip
+app/src/main/assets/git-toolchain.zip
+app/src/main/assets/shell-toolchain.zip
+app/src/main/jniLibs/
+
+# Build outputs and logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+artifacts/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

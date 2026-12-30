@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_save"
+        android:icon="@drawable/ic_save"
+        android:title="@string/action_save"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_check"
+        android:icon="@drawable/ic_check"
+        android:title="@string/action_check"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_run"
+        android:icon="@drawable/ic_play"
+        android:title="@string/action_run"
+        app:iconTint="@color/accent"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_stop"
+        android:icon="@drawable/ic_stop"
+        android:title="@string/action_stop"
+        app:iconTint="@color/error"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_build"
+        android:title="@string/action_build"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_test"
+        android:title="@string/action_test"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_lint"
+        android:title="@string/action_lint"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_find"
+        android:title="@string/action_find"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_undo"
+        android:title="@string/action_undo"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_redo"
+        android:title="@string/action_redo"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_goto_line"
+        android:title="@string/action_goto_line"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_outline"
+        android:title="@string/action_outline"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_hover"
+        android:title="@string/action_hover"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_definition"
+        android:title="@string/action_definition"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_packages"
+        android:title="@string/action_packages"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_delete_project"
+        android:title="@string/action_delete_project"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_export_zip"
+        android:title="@string/action_export_zip"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_import_zip"
+        android:title="@string/action_import_zip"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_report_bug"
+        android:title="@string/action_report_bug"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_check_updates"
+        android:title="@string/action_check_updates"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+</menu>

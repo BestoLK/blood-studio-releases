@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="stylesheet" href="xterm.css">
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0B0D12; overflow: hidden; }
+  #term { width: 100%; height: 100%; padding: 4px 6px 2px 8px; box-sizing: border-box; }
+  .xterm .xterm-viewport { background-color: #0B0D12 !important; }
+</style>
+</head>
+<body>
+<div id="term"></div>
+<script src="xterm.js"></script>
+<script src="xterm-addon-fit.js"></script>
+<script>
+  (function () {
+    var term = new Terminal({
+      cursorBlink: true,
+      cursorStyle: 'bar',
+      fontFamily: 'monospace',
+      fontSize: 13,
+      lineHeight: 1.12,
+      letterSpacing: 0,
+      scrollback: 8000,
+      allowProposedApi: true,
+      theme: {
+        background: '#0B0D12',
+        foreground: '#E7EAF0',
+        cursor: '#FF5C6C',
+        cursorAccent: '#0B0D12',
+        selectionBackground: '#3A4252',
+        black: '#1A1F29',
+        red: '#FF5C6C',
+        green: '#5DD68A',
+        yellow: '#FFCB6B',
+        blue: '#6CB6FF',
+        magenta: '#C792EA',
+        cyan: '#89DDFF',
+        white: '#E7EAF0',
+        brightBlack: '#5C6675',
+        brightRed: '#FF7B8A',
+        brightGreen: '#7FE3A3',
+        brightYellow: '#FFD98A',
+        brightBlue: '#8FC7FF',
+        brightMagenta: '#D8AEF5',
+        brightCyan: '#A5E7FF',
+        brightWhite: '#FFFFFF'
+      }
+    });
+    var fit = new FitAddon.FitAddon();
+    term.loadAddon(fit);
+    term.open(document.getElementById('term'));
+
+    var started = false;
+    function doFit() {
+      try { fit.fit(); } catch (e) {}
+    }
+    function notifyResize() {
+      if (window.AndroidTerminal) {
+        try { AndroidTerminal.resize(term.cols, term.rows); } catch (e) {}
+      }
+    }
+    window.addEventListener('resize', function () {
+      doFit();
+      notifyResize();
+    });
+    term.onResize(function (size) {
+      if (window.AndroidTerminal) {
+        try { AndroidTerminal.resize(size.cols, size.rows); } catch (e) {}
+      }
+    });
+    term.onData(function (data) {
+      if (window.AndroidTerminal) {
+        try { AndroidTerminal.input(data); } catch (e) {}
+      }
+    });
+
+    // Called from Kotlin with base64-encoded UTF-8 bytes from the PTY.
+    window.termWrite = function (b64) {
+      var bin = atob(b64);
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      term.write(bytes);
+    };
+    window.termReset = function () {
+      term.reset();
+      doFit();
+      notifyResize();
+    };
+    window.termFocus = function () {
+      try { term.focus(); } catch (e) {}
+    };
+    window.termFit = function () {
+      doFit();
+      notifyResize();
+    };
+    window.termSetFontSize = function (n) {
+      try {
+        term.options.fontSize = n;
+        doFit();
+        notifyResize();
+      } catch (e) {}
+    };
+    window.termPaste = function (text) {
+      if (window.AndroidTerminal) {
+        try { AndroidTerminal.input(text); } catch (e) {}
+      }
+    };
+
+    setTimeout(function () {
+      doFit();
+      if (!started && window.AndroidTerminal) {
+        started = true;
+        try { AndroidTerminal.ready(term.cols, term.rows); } catch (e) {}
+      }
+      try { term.focus(); } catch (e) {}
+    }, 80);
+  })();
+</script>
+</body>
+</html>
